@@ -1,0 +1,32 @@
+import random
+
+print("ЧЕГО СКАЗАТЬ-ТО ХОТЕЛ, МИЛОК?!")
+
+count = 0
+
+while True:
+    text = input("> ")
+
+    if text == "ПОКА":
+        count += 1
+        if count == 3:
+            print("ДО СВИДАНИЯ, МИЛЫЙ!")
+            break
+        else:
+            year = random.randint(1930, 1950)
+            print(f"НЕТ, НИ РАЗУ С {year} ГОДА!")
+            continue
+
+    smol = False
+    for letr in text:
+        if 'а' <= letr <= 'я':
+            smol = True
+            break
+
+    if smol:
+        print("АСЬ?! ГОВОРИ ГРОМЧЕ, ВНУЧЕК!")
+    else:
+        year = random.randint(1930, 1950)
+        print(f"НЕТ, НИ РАЗУ С {year} ГОДА!")
+
+    count = 0
